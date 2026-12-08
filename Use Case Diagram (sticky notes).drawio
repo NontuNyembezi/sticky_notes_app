@@ -1,0 +1,178 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TIyKPnB8m_d5eGRY-c82">
+    <mxGraphModel dx="750" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="Use Case Diagram" vertex="1">
+          <mxGeometry height="40" width="150" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="310" />
+            </Array>
+            <mxPoint x="100" y="330" as="sourcePoint" />
+            <mxPoint x="100" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="280" as="sourcePoint" />
+            <mxPoint x="140" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="380" as="sourcePoint" />
+            <mxPoint x="100" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="330" as="sourcePoint" />
+            <mxPoint x="120" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="320" width="280" x="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sticky Notes Application" vertex="1">
+          <mxGeometry height="30" width="140" x="310" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Create a note" vertex="1">
+          <mxGeometry height="40" width="210" x="270" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Edit a note" vertex="1">
+          <mxGeometry height="40" width="210" x="275" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="View an individual note" vertex="1">
+          <mxGeometry height="40" width="210" x="275" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="View all notes" vertex="1">
+          <mxGeometry height="40" width="210" x="275" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Delete a note" vertex="1">
+          <mxGeometry height="40" width="210" x="270" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-17" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="YI1HMUT6vvf8rU3mQttl-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="280" as="sourcePoint" />
+            <mxPoint x="210" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User" vertex="1">
+          <mxGeometry height="30" width="60" x="70" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-20" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="280" as="sourcePoint" />
+            <mxPoint x="275" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="YI1HMUT6vvf8rU3mQttl-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="280" as="sourcePoint" />
+            <mxPoint x="270" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="YI1HMUT6vvf8rU3mQttl-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="280" as="sourcePoint" />
+            <mxPoint x="270" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-25" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="280" as="sourcePoint" />
+            <mxPoint x="270" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-26" parent="1" style="shape=table;tableRender=collapsed;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="296" width="540" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-27" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="30" width="540" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-28" parent="YI1HMUT6vvf8rU3mQttl-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Use Case" vertex="1">
+          <mxGeometry height="30" width="260" as="geometry">
+            <mxRectangle height="30" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-29" parent="YI1HMUT6vvf8rU3mQttl-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="What it means" vertex="1">
+          <mxGeometry height="30" width="280" x="260" as="geometry">
+            <mxRectangle height="30" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-31" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="54" width="540" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-32" parent="YI1HMUT6vvf8rU3mQttl-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="Create a note" vertex="1">
+          <mxGeometry height="54" width="260" as="geometry">
+            <mxRectangle height="54" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-33" parent="YI1HMUT6vvf8rU3mQttl-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="The user enters a title and content, and saves a new note" vertex="1">
+          <mxGeometry height="54" width="280" x="260" as="geometry">
+            <mxRectangle height="54" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-35" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="53" width="540" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-36" parent="YI1HMUT6vvf8rU3mQttl-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="View all notes" vertex="1">
+          <mxGeometry height="53" width="260" as="geometry">
+            <mxRectangle height="53" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-37" parent="YI1HMUT6vvf8rU3mQttl-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="The application displays all the saved notes" vertex="1">
+          <mxGeometry height="53" width="280" x="260" as="geometry">
+            <mxRectangle height="53" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-39" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="53" width="540" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-40" parent="YI1HMUT6vvf8rU3mQttl-39" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="View an individual note" vertex="1">
+          <mxGeometry height="53" width="260" as="geometry">
+            <mxRectangle height="53" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-41" parent="YI1HMUT6vvf8rU3mQttl-39" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="The user opens a particular note to see its details" vertex="1">
+          <mxGeometry height="53" width="280" x="260" as="geometry">
+            <mxRectangle height="53" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-42" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="53" width="540" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-43" parent="YI1HMUT6vvf8rU3mQttl-42" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="Edit a note" vertex="1">
+          <mxGeometry height="53" width="260" as="geometry">
+            <mxRectangle height="53" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-44" parent="YI1HMUT6vvf8rU3mQttl-42" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="The user changes the title or content of an existing note" vertex="1">
+          <mxGeometry height="53" width="280" x="260" as="geometry">
+            <mxRectangle height="53" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-45" parent="YI1HMUT6vvf8rU3mQttl-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="53" width="540" y="243" as="geometry" />
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-46" parent="YI1HMUT6vvf8rU3mQttl-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="Delete a note" vertex="1">
+          <mxGeometry height="53" width="260" as="geometry">
+            <mxRectangle height="53" width="260" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YI1HMUT6vvf8rU3mQttl-47" parent="YI1HMUT6vvf8rU3mQttl-45" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="The user confirms that they want to remove a note" vertex="1">
+          <mxGeometry height="53" width="280" x="260" as="geometry">
+            <mxRectangle height="53" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

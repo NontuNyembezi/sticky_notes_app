@@ -1,0 +1,48 @@
+{% extends 'notes/base.html' %}
+
+{% block title %}{{ note.title }}{% endblock %}
+
+{% block content %}
+
+<div class="note-detail">
+
+    <h2>{{ note.title }}</h2>
+
+    <hr>
+
+    <p>{{ note.content|linebreaks }}</p>
+
+    <hr>
+
+    <small>
+        Created: {{ note.created_at|date:"d M Y, H:i" }}
+    </small>
+
+    <br>
+
+    <small>
+        Last updated: {{ note.updated_at|date:"d M Y, H:i" }}
+    </small>
+
+</div>
+
+<div class="mt-4">
+
+    <a href="{% url 'note_update' note.pk %}"
+       class="btn btn-primary">
+        Edit Note
+    </a>
+
+    <a href="{% url 'note_delete' note.pk %}"
+       class="btn btn-danger">
+        Delete Note
+    </a>
+
+    <a href="{% url 'note_list' %}"
+       class="btn btn-secondary">
+        Back to Notes
+    </a>
+
+</div>
+
+{% endblock %}

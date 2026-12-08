@@ -1,0 +1,102 @@
+
+/* Overall page styling */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Main page headings */
+h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Sticky note cards */
+.note-card {
+    min-height: 220px;
+    padding: 22px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Slight lift when hovering over a note */
+.note-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Different sticky note colours */
+.note-column:nth-child(4n + 1) .note-card {
+    background-color: #fff3a6;
+}
+
+.note-column:nth-child(4n + 2) .note-card {
+    background-color: #d9f4d0;
+}
+
+.note-column:nth-child(4n + 3) .note-card {
+    background-color: #dcecff;
+}
+
+.note-column:nth-child(4n + 4) .note-card {
+    background-color: #f8dced;
+}
+
+/* Note titles */
+.note-card h3 a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.note-card h3 a:hover {
+    text-decoration: underline;
+}
+
+/* Note content */
+.note-card p {
+    color: #444;
+    overflow-wrap: anywhere;
+}
+
+/* Forms */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+form textarea {
+    min-height: 180px;
+}
+
+/* Form labels */
+form label {
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+    margin-right: 5px;
+}
+
+/* Individual note page */
+.note-detail {
+    background-color: #fff3a6;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
